@@ -1,0 +1,4 @@
+text-2xl, sm, .. more
+to let the tailwid recomd : tailwin.config.js
+
+class="mhax-w-3xl text-center px-4" : for center
