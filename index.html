@@ -1,29 +1,108 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      body {
+        font-family: "Courier New", Courier, monospace;
+      }
+
+      @keyframes zoomBg {
+        from {
+          background-size: 110%;
+        }
+        to {
+          background-size: 100%;
+        }
+      }
+      .hero-bg {
+        background-size: 110%;
+        animation: zoomBg 6s ease-in-out infinite alternate;
+      }
+    
+    </style>
   </head>
+
   <body>
-   <div class="bg-gray-50">
-    <div class="flex justify-between items-center px-4 py-5">
+    <div class="bg-gray-50">
+      <div class="flex justify-between items-center px-4 py-5">
         <h1 class="text-2xl font-bold text-red-500">Terkork Technology</h1>
         <ul class="flex gap-10">
-            <li class="hover:text-red-500 cursor-pointer">Home</li>
-            <li class="hover:text-red-500 cursor-pointer">Services</li>
-            <li class="hover:text-red-500 cursor-pointer">About Us</li>
+          <li class="hover:text-red-500 cursor-pointer">Home</li>
+          <li class="hover:text-red-500 cursor-pointer" ><a href="#service">Services</a></li>
+          <li class="hover:text-red-500 cursor-pointer">About Us</li>
         </ul>
-    </div>
+      </div>
 
- <!-- Hero Section-->
-  <section class="h-[500px] bg-cover bg-center flex items-center justify-center" style="background-image: url('https://imgs.search.brave.com/GFrUsSz7EnsNxLqV9U9Oj0UOoJqwivZqFBfo0TuM7Wo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9kaWdpdGFsLXRl/Y2hub2xvZ3ktZnV0/dXJpc3RpYy1iYW5u/ZXItd2l0aC1jaXJj/dWl0LWxpbmVzXzMy/NzA3Mi0yNDcxNS5q/cGc_c2VtdD1haXNf/aHlicmlkJnc9NzQw/JnE9ODA');">
-    <div class="mhax-w-3xl text-center px-4 font-sans">
-        <h2 class="text-4xl font-bold text-white">We make technology work for you, to enhance your business</h2>
-        <p class="mt-3 text-white">At Terkork Technology, we specialize in delivering innovative tech solutions that drive business success. Our team of experts is dedicated to understanding your unique needs and providing tailored services that help you stay ahead in a rapidly evolving digital landscape.</p>
-        <button class="bg-blue-500 px-4 py-3 rounded-sm mt-3">Learn more</button>
+      <!-- Hero Section-->
+      <section
+        class="h-[500px] bg-cover bg-center flex flex-col items-center justify-center hero-bg"
+        style="
+          background-image: url('https://imgs.search.brave.com/GFrUsSz7EnsNxLqV9U9Oj0UOoJqwivZqFBfo0TuM7Wo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9kaWdpdGFsLXRl/Y2hub2xvZ3ktZnV0/dXJpc3RpYy1iYW5u/ZXItd2l0aC1jaXJj/dWl0LWxpbmVzXzMy/NzA3Mi0yNDcxNS5q/cGc_c2VtdD1haXNf/aHlicmlkJnc9NzQw/JnE9ODA');
+        "
+      >
+        <h2 class="text-4xl font-bold text-white">
+          We make technology work for you, to enhance your business
+        </h2>
+        <div class="mhax-w-3xl text-center px-4 font-sans">
+          <p class="mt-3 text-white">
+            At Terkork Technology, we specialize in delivering innovative tech
+            solutions that drive business success. Our team of experts is
+            dedicated to understanding your unique needs and providing tailored
+            services that help you stay ahead in a rapidly evolving digital
+            landscape.
+          </p>
+          <button class="bg-blue-500 px-4 py-3 rounded-sm mt-3">
+            Learn more
+          </button>
+        </div>
+      </section>
+
+      <!-- AAbout us-->
+      <section>
+        <div class="grid grid-cols-2 mt-15 ml-10 mb-10">
+          <img
+            src="https://imgs.search.brave.com/sdIbN3_g112HrAfZyqi6z5G03XvchApsHnV-pJM-8o4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/Y3JlYXRlLnZpc3Rh/LmNvbS9hcGkvbWVk/aWEvc21hbGwvMTc0/NjUxODk2L3N0b2Nr/LXBob3RvLXRlYW13/b3Jr"
+            class="rounded-lg w-[450px] h-[250px] object-cover"
+          />
+          <div>
+            <h2 class="text-3xl font-bold mt-5">About Us</h2>
+            <p class="mt-3">
+              Terkork Technology is a leading provider of cutting-edge
+              technology solutions designed to empower businesses in the digital
+              age. With a team of experienced professionals, we are committed to
+              delivering innovative services that drive growth and efficiency
+              for our clients.
+            </p>
+            <button class="bg-blue-500 px-4 py-3 rounded-sm mt-3">
+              Read more
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- switch side-->
+      <section id="service">
+        <div class="grid grid-cols-2 mt-30 ml-10 mb-10">
+                  <div>
+          <h2 class="font-bold text-3xl mb-1">Services</h2>
+          <p>
+            Our comprehensive range of services includes software development,
+            IT consulting, cloud solutions, and cybersecurity. We work closely
+            with our clients to understand their unique needs and deliver
+            customized solutions that help them achieve their business goals.
+          </p>
+          <button class="bg-blue-500 px-4 py-3 rounded-sm mt-3">Read more</button>
+        </div>
+        <img
+src="https://imgs.search.brave.com/KyYso7yI3eGmXLC3RTEfGoy8RYPk2lkrU_m4iidTc70/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTQ0/NjMxMTU0Ni9waG90/by95b3VuZy13b21h/bi1jZW8tYW5kLXBy/b2dyYW1tZXItaW4t/c21hcnQtZ2xhc3Nl/cy13b3JraW5nLXdp/dGgtbGFwdG9wLWF0/LW5pZ2h0LmpwZz9z/PTYxMng2MTImdz0w/Jms9MjAmYz0wOVdy/NmVUSmQzcEJmdXpZ/akg0NUk0ZnQxNVQ0/RUpydmJ1cXBVeGNy/TlpZPQ"
+          alt=""
+          class="rounded-lg w-[450px] h-[250px] object-cover ml-25"
+        />
+        </div>
+      </section>
     </div>
-  </section>
-   </div>
   </body>
 </html>
